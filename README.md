@@ -1,11 +1,16 @@
-<div align="center">
+# Camp Marketing Planning
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A project for planning, organizing, and managing marketing activities for a camp.
 
-  <h1>Built with AI Studio</h2>
+## Objectives
+- Increase camp awareness and visibility.
+- Attract more participants.
+- Develop effective promotional strategies.
+- Manage marketing campaigns and budgets.
+- Track marketing performance.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Project Status
+Planning and development phase.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Expected Outcome
+A practical marketing plan that improves camp promotion, audience engagement, and participation.
